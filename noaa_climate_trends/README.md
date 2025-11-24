@@ -16,3 +16,4 @@ The analysis pipeline includes:
 5. Visualizing climate trends with Matplotlib
 
 This notebook is part of a broader Climate Analytics Portfolio.
+![Climate Trend 2015–2020](noaa_trend_2015_2020.png)

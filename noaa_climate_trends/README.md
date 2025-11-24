@@ -17,3 +17,4 @@ The analysis pipeline includes:
 
 This notebook is part of a broader Climate Analytics Portfolio.
 ![Climate Trend 2015–2020](noaa_trend_2015_2020.png)
+*Year-over-year average monthly temperature trends from NOAA GSOD (2015–2020).*
